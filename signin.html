@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Register Form Modern</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Segoe UI", sans-serif;
+        background: linear-gradient(135deg, #4facfe, #a044ff);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        width: 750px;
+        background: #fff;
+        padding: 40px 50px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    .header {
+        background: #222;
+        color: white;
+        padding: 18px;
+        text-align: center;
+        font-size: 22px;
+        border-radius: 10px 10px 0 0;
+        margin-top: -40px;
+        margin-left: -50px;
+        margin-right: -50px;
+        margin-bottom: 30px;
+    }
+
+    label {
+        display: block;
+        font-size: 15px;
+        margin-bottom: 6px;
+        color: #444;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        margin-bottom: 18px;
+        font-size: 15px;
+        background: #eee;
+    }
+
+    .row {
+        display: flex;
+        gap: 15px;
+    }
+
+    .row .col {
+        flex: 1;
+    }
+
+    .radio-group {
+        margin: 15px 0;
+        font-size: 15px;
+        color: #333;
+    }
+
+    .radio-group label {
+        display: inline-flex;
+        align-items: center;
+        margin-right: 20px;
+        font-size: 15px;
+    }
+
+    .btn {
+        width: 160px;
+        padding: 12px;
+        background: #ff4d5a;
+        color: white;
+        border: none;
+        cursor: pointer;
+        border-radius: 6px;
+        font-size: 16px;
+        margin-top: 10px;
+    }
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">EVENT REGISTRATION FORM</div>
+
+        <div class="row">
+            <div class="col">
+                <label>First Name</label>
+                <input type="text" placeholder="First Name">
+            </div>
+            <div class="col">
+                <label>Last Name</label>
+                <input type="text" placeholder="Last Name">
+            </div>
+        </div>
+
+        <label>Company</label>
+        <input type="text" placeholder="Company Name">
+
+        <label>Email</label>
+        <input type="email" placeholder="example@email.com">
+
+        <div class="row">
+            <div class="col" style="max-width: 150px;">
+                <label>Area Code</label>
+                <input type="text" placeholder="Code">
+            </div>
+            <div class="col">
+                <label>Phone Number</label>
+                <input type="text" placeholder="Phone Number">
+            </div>
+        </div>
+
+        <label>Subject</label>
+        <select>
+            <option>Pilih Opsi</option>
+            <option>Informasi</option>
+            <option>Pendaftaran</option>
+            <option>Lainnya</option>
+        </select>
+
+        <div class="radio-group">
+            <span>Are you an existing customer?</span><br><br>
+            <label><input type="radio" name="customer" checked> Yes</label>
+            <label><input type="radio" name="customer"> No</label>
+        </div>
+
+        <button class="btn">REGISTER</button>
+    </div>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Login Modern</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Segoe UI", sans-serif;
+        background: url('background.jpg') center/cover no-repeat fixed;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        backdrop-filter: blur(4px);
+    }
+
+    .login-box {
+        width: 420px;
+        background: #fff;
+        padding: 35px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        text-align: center;
+        animation: fadeIn 0.5s ease;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .logo {
+        width: 80px;
+        height: 80px;
+        background: #f39c12;
+        color: white;
+        font-size: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50%;
+        margin: 0 auto 15px;
+    }
+
+    h2 {
+        margin-bottom: 25px;
+        font-weight: 500;
+    }
+
+    .input-box {
+        text-align: left;
+        margin-bottom: 15px;
+    }
+
+    .input-box label {
+        font-size: 14px;
+        color: #555;
+    }
+
+    .input-box input {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 15px;
+    }
+
+    .flex {
+        display: flex;
+        justify-content: space-between;
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 16px;
+        color: white;
+        margin-bottom: 12px;
+    }
+
+    .btn-login { background: #1e88e5; }
+    .btn-register { background: #888; }
+
+    .btn-register a {
+        color: white;
+        text-decoration: none;
+    }
+
+    .divider {
+        margin: 18px 0;
+        font-size: 14px;
+        color: #777;
+        position: relative;
+    }
+
+    .divider:before, .divider:after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        width: 40%;
+        height: 1px;
+        background: #ddd;
+    }
+
+    .divider:before { left: 0; }
+    .divider:after { right: 0; }
+
+    .social-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        padding: 12px;
+        color: white;
+        border-radius: 6px;
+        margin-bottom: 10px;
+        font-size: 15px;
+        cursor: pointer;
+    }
+
+    .fb { background: #3b5998; }
+    .google { background: #d32f2f; }
+    .yahoo { background: #7b1fa2; }
+
+    .social-btn i {
+        margin-right: 8px;
+    }
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="login-box">
+        <div class="logo">J</div>
+        <h2>Login ke akun Anda</h2>
+
+        <div class="input-box">
+            <label>Email</label>
+            <input type="email" placeholder="Masukkan email" />
+        </div>
+
+        <div class="input-box">
+            <label>Password</label>
+            <input type="password" placeholder="Masukkan password" />
+        </div>
+
+        <div class="flex">
+            <label><input type="checkbox" /> Ingat saya</label>
+            <a href="#">Lupa Password?</a>
+        </div>
+
+        <button class="btn-login">Login</button>
+        <button class="btn-register"><a href="signin.html">Register</a></button>
+
+        <div class="divider">atau</div>
+
+        <div class="social-btn fb"><i class="fab fa-facebook-f"></i> Login dengan Facebook</div>
+        <div class="social-btn google"><i class="fab fa-google"></i> Login dengan Google</div>
+        <div class="social-btn yahoo"><i class="fab fa-yahoo"></i> Login dengan Yahoo</div>
+    </div>
+</body>
+</html>

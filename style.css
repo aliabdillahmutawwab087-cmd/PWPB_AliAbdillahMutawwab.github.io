@@ -1,0 +1,446 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+}
+
+.navbar {
+    background: linear-gradient(50deg, rgba(26, 181, 237, 1), rgba(23, 58, 91, 1));
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+}
+
+.logo {
+    margin-left: 50px;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    margin-left: 70px;
+}
+
+ul li {
+    font-size: 20px;
+    font-family: calibri;
+    list-style: none;
+    margin-right: 70px;
+}
+
+li a {
+    color: white;
+}
+
+.span1 {
+    display: flex;
+    align-items: center;
+}
+
+.span1 li {
+    list-style: none;
+    font-family: calibri;
+    font-size: 20px;
+    margin-right: 40px;
+}
+
+/* Shop */
+
+.home1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(149, 226, 248, 1);
+}
+
+.kata h2 {
+    color: rgba(213, 171, 141, 1);
+    font-size: 36px;
+    font-family: serif;
+    letter-spacing: 6px;
+    margin-bottom: 20px;
+}
+
+.kata .kata1 {
+    color: rgba(112, 112, 112, 1);
+    font-size: 20px;
+    font-family: calibri;
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.kata .kata2 {
+    text-align: center;
+    color: rgba(255, 255, 255, 1);
+    background-color: rgba(61, 160, 202, 1);
+    width: 138px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 10px;
+    font-family: serif;
+    font-size: 14px;
+}
+
+.background-title {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.background-title2{
+    display: flex;
+    background-color: rgba(52, 103, 169, 1);
+}
+
+.title-same {
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.title-1 {
+    background-color: rgba(28, 75, 137, 1);
+    width: 150px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    border-radius: 30px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 30px;
+    margin-right: 450px;
+}
+
+.title-2 a {
+    display: flex;
+    align-items: center;
+    margin-top: -5px;
+}
+
+.title-1 img {
+    width: 50px;
+    height: 50px;
+    margin-top: 1px;
+}
+
+.title-2 img {
+    width: 30px;
+    height: 30px;
+    margin-top: 5px;
+}
+
+.title-1 p {
+    font-family: calibri;
+    padding-bottom: 6px;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+}
+
+.title-2 p {
+    font-family: calibri;
+    padding-right: 50px;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+}
+
+.h44 {
+    display: grid;
+    justify-content: center;
+}
+
+.h44 h4 {
+    text-align: center;
+    margin-top: 60px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 38px;
+    color: rgba(52, 103, 169, 1);
+}
+
+.liner {
+    justify-content: center;
+    background-color: rgba(125, 143, 154, 1);
+    padding: 2px;
+    width: 200px;
+    margin-top: 5px;
+    margin-left: 6.5px;
+}
+
+.grid1 {
+    display: flex;
+    justify-content: center;
+}
+
+.grid2 {
+    display: grid;
+    grid-template-columns: repeat(3, 260px);
+    grid-template-rows: repeat(3, 300px);
+}
+
+.img-ikan {
+    margin-top: 90px;
+}
+
+.img-ikan img {
+    background-color: rgba(123, 177, 216, 1);
+    padding-bottom: 50px;
+    border-radius: 5px;
+    margin-left: 20px;
+    transition: 0.2s;
+}
+
+.img-ikan img:hover {
+    box-shadow: 0 5px 5px black;
+}
+
+.pp {
+    text-align: center;
+    margin-top: -55px;
+    margin-left: 20px;
+    border-radius: 5px;
+}
+
+.pp .harga {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 5px;
+    font-weight: 900;
+    color: rgb(255, 255, 255);
+}
+
+.pp .nama-ikan {
+    color: black;
+    font-family: calibri;
+    font-size: 22px;
+}
+
+.grid3 {
+    margin-left: 50px;
+}
+
+.grid4 {
+    margin-left: 50px;
+}
+
+.pertama {
+    background-color: rgba(123, 177, 216, 1);
+    margin-top: 20px;
+    width: 260px;
+    height: 250px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px;
+}
+
+.line .satu {
+    margin-left: 85px;
+    margin-top: 12px;
+    margin-bottom: 6px;
+    color: white;
+    font-size: 20px;
+    white-space: nowrap;
+}
+
+.first {
+    display: flex;
+}
+
+.duaa {
+    background-color: rgba(158, 131, 56, 1);
+    width: 1px;
+    padding: 0 1px 15px 1px;
+    margin-left: 42px;
+    box-shadow: 0 0 5px;
+}
+
+.first .dua {
+    background-color: rgba(28, 75, 137, 1);
+    padding: 7px;
+    padding-bottom: -15px;
+    border-radius: 100%;
+    margin-top: -5px;
+    margin-left: 30px;
+    margin-bottom: 35px;
+    font-size: 6px;
+    color: white;
+    box-shadow: 0 0 5px rgba(119, 241, 255, 1);
+    border: 1px solid rgba(119, 241, 255, 1);
+}
+
+.gambar {
+    margin-left: 30px;
+}
+
+.unline {
+    background-color: rgba(125, 143, 154, 1);
+    padding: 2px;
+    margin-top: -5px;
+    margin-bottom: 12px;
+    margin-left: 80px;
+    margin-right: -10px;
+}
+
+.first-1 {
+    margin-left: 80px;
+    font-size: 20px;
+}
+
+.tiga {
+    margin-bottom: 10px;
+}
+
+.waktu {
+    margin-left: 40px;
+}
+
+.waktu .empat {
+    color: white;
+    font-weight: 900;
+}
+
+.waktu span {
+    margin-left: 15px;
+    font-weight: 100;
+}
+
+.waktu .span1 {
+    margin-top: -20px;
+    margin-left: 100px;
+}
+
+.grid5 {
+    background-color: rgba(142, 185, 204, 1);
+    width: 260px;
+    border-radius: 5px;
+    margin-top: 20px;
+    box-shadow: 0 0 10px;
+}
+
+.lima {
+    color: white;
+    margin-left: 40px;
+    font-size: 22px;
+}
+
+.grid5 img {
+    margin-left: 50px;
+}
+
+.enam {
+    font-size: 15px;
+    font-family: calibri;
+    text-align: center;
+}
+
+.grid6 {
+    display: flex;
+    background-color: rgba(168, 195, 200, 1);
+    margin-top: 20px;
+    padding-bottom: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px;
+}
+
+.tujuh {
+    font-size: 22px;
+    color: white;
+    margin-top: 35px;
+    margin-left: 12px;
+}
+
+.delapan {
+    font-family: calibri;
+    font-size: 15px;
+    margin-top: 15px;
+    margin-left: 30px;
+}
+
+.span-tuna {
+    color: rgba(217, 255, 0, 1);
+    font-weight: 900;
+}
+
+.img-1 img {
+    border-radius: 8px;
+    margin-top: 30px;
+    margin-left: 12px;
+    margin-bottom: 12px;
+}
+
+.footer1 {
+    background-color: rgba(23, 58, 91, 1);
+    padding-bottom: 100px;
+    margin-top: 80px;
+}
+
+.menu1 {
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+}
+
+.order p {
+    font-size: 32px;
+    font-family: serif;
+    color: white;
+}
+
+.order1 {
+    display: grid;
+}
+
+.order1 input {
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+    margin-top: 20px;
+}
+
+.order2 {
+    display: grid;
+}
+
+.order2 textarea {
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    width: 250px;
+    height: 70px;
+}
+
+.order2 button {
+    border: none;
+    border-radius: 5px;
+    background-color: rgba(61, 160, 202, 1);
+    margin-top: 15px;
+    height: 25px;
+}
+
+.pay-title p {
+    font-size: 32px;
+    font-family: serif;
+    color: white;
+}
+
+.payy {
+    width: 100px;
+    display: grid;
+    margin-top: 15px;
+}
+
+.follow-title p {
+    font-size: 32px;
+    font-family: serif;
+    color: white;
+}
+
+.ikuti {
+    display: grid;
+    justify-content: center;
+}
+
+.ikuti1 {
+    background-color: white;
+    border-radius: 20%;
+    margin-top: 20px;
+}
